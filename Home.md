@@ -10,7 +10,7 @@ I wanted to write the auto discovery script with the fewest number of dependenci
 
 ### Project Directions
 
-`bash` has horrible string handling, and I may rewrite/port this functionality to a more capable language like Python. Should anyone want to do this before me, I welcome your contribution.
+`bash` has horrible string handling, and I may rewrite/port this functionality to a more capable language like Python or even `expect-lite`. Should anyone want to do this before me, I welcome your contribution.
 
 As I think of new features/functionality, I'll add them. That is how 'Dual Stack', and calling `nmap` features were created. I welcome any suggestions are bug reports in the github issues section.
 
